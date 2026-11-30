@@ -59,4 +59,4 @@ listening.
 ## Contact
 
 - Email: [app.melophile@gmail.com](mailto:app.melophile@gmail.com)
-- Support the project: [ko-fi.com/gregoryam](https://ko-fi.com/gregoryam)
+- Support the project: [ko-fi.com/melophileapp](https://ko-fi.com/melophileapp)
